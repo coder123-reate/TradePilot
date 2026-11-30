@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradePilot — Educational Simulation Trading Journal</title>
+  <meta name="description" content="TradePilot is an educational, simulation-only trading journal and learning dashboard using fictional sample data.">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="app" class="app-root">
+    <div class="loading-shell" role="status" aria-live="polite">
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <p>Loading TradePilot simulation environment…</p>
+    </div>
+  </div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+  <noscript>
+    <div class="noscript-banner">
+      TradePilot requires JavaScript enabled and must be served over a local HTTP server (for example, <code>node scripts/dev-server.mjs</code>).
+    </div>
+  </noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
